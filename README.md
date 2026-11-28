@@ -49,7 +49,7 @@ All thresholds are starting values and are set at the top of the code.
 
 ## Prototype
 
-![Prototype showing the fall alert](prototype.jpg)
+![Prototype showing the fall alert](prototype-microproj.jpg)
 
 ## Limitations
 
